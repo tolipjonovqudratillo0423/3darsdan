@@ -24,6 +24,7 @@ class House(models.Model):
     bedroom = models.PositiveIntegerField(default=1)
     bathroom = models.PositiveIntegerField(default=1)
     area = models.PositiveIntegerField(default=100)
+    floor = models.PositiveBigIntegerField(default=1)
     parking = models.PositiveIntegerField(default=1)
     created_at = models.DateTimeField(auto_now_add=True)
     is_published = models.BooleanField(default=True)
